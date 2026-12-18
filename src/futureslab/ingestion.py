@@ -50,7 +50,7 @@ def quote_from_row(row: dict[str, Any]) -> Quote:
         contract,
         day("session"),
         float(row["settlement"]),
-        int(row["volume"]),
+        None if row["volume"] is None else int(row["volume"]),
         utc(row["event_at"]),
         utc(row["available_at"]),
         utc(row["ingested_at"]),
@@ -75,11 +75,15 @@ def import_quotes(root: Path, path: Path, dataset: str = "futures") -> int:
     digest = snapshot(root, dataset, payload, retrieved)
     manifest_path = root / "bronze" / dataset / digest / "manifest.json"
     retrieved = utc(json.loads(manifest_path.read_text())["retrieved_at"])
-    frame = (
-        pl.read_parquet(BytesIO(payload))
-        if path.suffix == ".parquet"
-        else pl.read_csv(BytesIO(payload), infer_schema=False)
-    )
+    try:
+        frame = (
+            pl.read_parquet(BytesIO(payload))
+            if path.suffix == ".parquet"
+            else pl.read_csv(BytesIO(payload), infer_schema=False)
+        )
+    except pl.exceptions.PolarsError as error:
+        atomic(root / "quarantine" / dataset / f"{digest}.bin", payload)
+        raise ValueError(f"Unreadable futures file quarantined ({digest})") from error
     quotes = []
     rejected = []
     for row in frame.iter_rows(named=True):
@@ -108,7 +112,13 @@ def import_quotes(root: Path, path: Path, dataset: str = "futures") -> int:
         raise ValueError("No quotes in source file")
     target = root / "silver" / dataset / f"partition={digest}" / "data.parquet"
     if not target.exists():
-        publish(root, "silver", dataset, digest, quote_frame(accepted))
+        publish(
+            root,
+            "silver",
+            dataset,
+            digest,
+            quote_frame(accepted).with_columns(pl.lit(digest).alias("source_sha256")),
+        )
     return len(accepted)
 
 
@@ -145,14 +155,21 @@ def observation_frame(rows: list[dict[str, Any]], retrieved: datetime, digest: s
 
 
 def publish_observations(
-    root: Path, source: str, payload: bytes, rows: list[dict[str, Any]], retrieved: datetime
+    root: Path,
+    source: str,
+    payload: bytes,
+    rows: list[dict[str, Any]],
+    retrieved: datetime,
+    source_url: str | None = None,
 ) -> int:
     if not rows:
         raise ValueError(f"No usable observations for {source}")
-    digest = snapshot(root, source, payload, retrieved)
+    digest = snapshot(root, source, payload, retrieved, source_url)
     manifest = json.loads((root / "bronze" / source / digest / "manifest.json").read_text())
     first_seen = utc(manifest["retrieved_at"])
-    publish(root, "silver", source, digest, observation_frame(rows, first_seen, digest))
+    target = root / "silver" / source / f"partition={digest}" / "data.parquet"
+    if not target.exists():
+        publish(root, "silver", source, digest, observation_frame(rows, first_seen, digest))
     return len(rows)
 
 

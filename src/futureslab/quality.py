@@ -62,7 +62,9 @@ def validate(
                 issue(quote, "post_last_trade", "error", "session ≤ last trade")
             elif not isfinite(quote.settlement):
                 issue(quote, "nonfinite_price", "error", "finite settlement")
-            elif quote.volume < 0 or (quote.open_interest is not None and quote.open_interest < 0):
+            elif (quote.volume is not None and quote.volume < 0) or (
+                quote.open_interest is not None and quote.open_interest < 0
+            ):
                 issue(quote, "negative_activity", "error", "volume and OI ≥ 0")
             elif any(x is not None for x in ohlc) and (
                 quote.low is None

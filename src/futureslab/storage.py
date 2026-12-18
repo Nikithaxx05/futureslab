@@ -1,7 +1,7 @@
 """Content-addressed snapshots and bitemporal observation queries."""
 
 from datetime import datetime, timezone
-from hashlib import sha256
+from hashlib import file_digest, sha256
 import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -33,10 +33,16 @@ def atomic(path: Path, payload: bytes) -> None:
             temp.unlink(missing_ok=True)
 
 
-def snapshot(root: Path, source: str, payload: bytes, retrieved: datetime) -> str:
+def snapshot(
+    root: Path, source: str, payload: bytes, retrieved: datetime, source_url: str | None = None
+) -> str:
     digest = sha256(payload).hexdigest()
     directory = root / "bronze" / source / digest
-    atomic(directory / "payload", payload)
+    target_payload = directory / "payload"
+    if target_payload.exists():
+        verify_snapshot(target_payload, digest)
+    else:
+        atomic(target_payload, payload)
     manifest = {
         "source": source,
         "sha256": digest,
@@ -44,6 +50,8 @@ def snapshot(root: Path, source: str, payload: bytes, retrieved: datetime) -> st
         "version": 1,
         "retrieved_at": retrieved.isoformat(),
     }
+    if source_url is not None:
+        manifest["source_url"] = source_url
     directory.mkdir(parents=True, exist_ok=True)
     # Exclusive publication preserves the first retrieval on identical reruns.
     with NamedTemporaryFile(dir=directory) as handle:
@@ -57,12 +65,23 @@ def snapshot(root: Path, source: str, payload: bytes, retrieved: datetime) -> st
     return digest
 
 
+def verify_snapshot(path: Path, expected: str) -> None:
+    with path.open("rb") as handle:
+        digest = file_digest(handle, "sha256").hexdigest()
+    if digest != expected:
+        raise ValueError(f"Bronze checksum mismatch: {path}")
+
+
 def publish(root: Path, layer: str, dataset: str, partition: str, frame: pl.DataFrame) -> Path:
     path = root / layer / dataset / f"partition={partition}" / "data.parquet"
     path.parent.mkdir(parents=True, exist_ok=True)
-    with NamedTemporaryFile(dir=path.parent) as handle:
-        frame.write_parquet(handle.name)
-        atomic(path, Path(handle.name).read_bytes())
+    with NamedTemporaryFile(dir=path.parent, delete=False) as handle:
+        temp = Path(handle.name)
+        try:
+            frame.write_parquet(temp)
+            temp.replace(path)
+        finally:
+            temp.unlink(missing_ok=True)
     return path
 
 

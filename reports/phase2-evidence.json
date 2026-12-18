@@ -1,0 +1,298 @@
+{
+  "publication_and_revisions": {
+    "data": "synthetic",
+    "decisions": 36,
+    "different_from_final_observation_date_join": 24,
+    "prepublication_latest_value_would_change": 12,
+    "revisions_would_replace_initial_in_between": 12
+  },
+  "liquidity": {
+    "data": "synthetic",
+    "decisions": 65,
+    "late_records_changed_pit_selection": 0,
+    "misdated_records_changed_selection": 7
+  },
+  "execution": {
+    "data": "synthetic",
+    "same_settlement_gross_usd": 42.61961433501682,
+    "next_settlement_gross_usd": 0.0,
+    "next_settlement_trades": 1
+  },
+  "contract_switch": {
+    "source": "https://www.cftc.gov/media/5296/InterimStaffReportNYMEX_WTICrudeOil/download",
+    "scope": "published retrospective settlements and closing spreads; no liquidity panel",
+    "settlements": [
+      {
+        "date": "2020-04-17",
+        "CLK2020": 18.27,
+        "CLM2020": 25.03
+      },
+      {
+        "date": "2020-04-20",
+        "CLK2020": -37.63,
+        "CLM2020": 20.43
+      },
+      {
+        "date": "2020-04-21",
+        "CLK2020": 10.01
+      }
+    ],
+    "june_price_lineage": "May settlement minus the reported May-minus-June closing spread",
+    "naive_roll_change_usd_per_bbl": 2.16,
+    "naive_return": 0.11822660098522168,
+    "roll_gap_usd_per_bbl": 58.06,
+    "may_same_contract_change_usd_per_bbl": -55.9,
+    "may_then_roll_gross_usd_per_contract": -55900.0,
+    "june_already_held_gross_usd_per_contract": -4600.0,
+    "additive_previous_price_usd_per_bbl": 76.33,
+    "ratio_defined": false
+  },
+  "fundamentals": {
+    "market_rows": 0,
+    "system_rows": 5482
+  },
+  "weather": {
+    "market_rows": 0,
+    "system_rows": 10980
+  },
+  "eia_gas_release": {
+    "market_rows": 0,
+    "system_rows": 3
+  },
+  "phase1_noaa": {
+    "payload_sha256": "ec30ce3122a2c4c9eb9b1364783fb8d751c873f332a1359b0aaba66380ef14ba",
+    "raw_records": 466034,
+    "raw_elements": {
+      "TMIN": {
+        "no_quality_flag": 57647,
+        "quality_flagged": 34
+      },
+      "TMAX": {
+        "no_quality_flag": 57647,
+        "quality_flagged": 34
+      },
+      "PRCP": {
+        "no_quality_flag": 57688,
+        "quality_flagged": 0
+      }
+    },
+    "derived_rows": 172916,
+    "counts_by_feature": {
+      "HDD18": 57614,
+      "CDD18": 57614,
+      "PRCP": 57688
+    },
+    "duplicate_feature_keys": 0
+  },
+  "archived_wpsr": {
+    "rule": "release_date must strictly precede decision date; intraday cutoff unknown",
+    "release_vintages": 6,
+    "comparisons": [
+      {
+        "observation_date": "2020-04-17",
+        "first_archived_release": "2020-04-22",
+        "decision_date": "2020-04-22",
+        "date_only_publication_value": null,
+        "revised_history_value": 518640.0
+      },
+      {
+        "observation_date": "2020-04-17",
+        "first_archived_release": "2020-04-22",
+        "decision_date": "2020-04-23",
+        "date_only_publication_value": 518640.0,
+        "revised_history_value": 518640.0
+      },
+      {
+        "observation_date": "2020-04-24",
+        "first_archived_release": "2020-04-29",
+        "decision_date": "2020-04-29",
+        "date_only_publication_value": null,
+        "revised_history_value": 527631.0
+      },
+      {
+        "observation_date": "2020-04-24",
+        "first_archived_release": "2020-04-29",
+        "decision_date": "2020-04-30",
+        "date_only_publication_value": 527631.0,
+        "revised_history_value": 527631.0
+      }
+    ]
+  },
+  "sources": {
+    "fundamentals": [
+      {
+        "source": "fundamentals",
+        "sha256": "034fc9b7d1d3703b8dfeb9a96f920c9c9b107607e3b9e36f6a0be24e62d4724f",
+        "run_id": "034fc9b7d1d3703b8dfeb9a96f920c9c9b107607e3b9e36f6a0be24e62d4724f",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:55.245459+00:00",
+        "source_url": "https://www.eia.gov/dnav/ng/hist/nw2_epg0_swo_r48_bcfw.htm",
+        "rows": 885,
+        "series": [
+          "NW2_EPG0_SWO_R48_BCF"
+        ],
+        "min_event": "2010-01-02 05:00:00+00:00",
+        "max_event": "2026-12-12 05:00:00+00:00"
+      },
+      {
+        "source": "fundamentals",
+        "sha256": "82d40cc9202fe0191b7a683fae424a1da54f6bb010c96ccb31805f30abdaf02f",
+        "run_id": "82d40cc9202fe0191b7a683fae424a1da54f6bb010c96ccb31805f30abdaf02f",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:52.918545+00:00",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCESTUS1&f=W",
+        "rows": 2307,
+        "series": [
+          "WCESTUS1"
+        ],
+        "min_event": "1982-08-21 04:00:00+00:00",
+        "max_event": "2026-12-12 05:00:00+00:00"
+      },
+      {
+        "source": "fundamentals",
+        "sha256": "9b85187a30f9b021bd9b06d3139f36ba010df71676525e821c7c4061f4337f12",
+        "run_id": "9b85187a30f9b021bd9b06d3139f36ba010df71676525e821c7c4061f4337f12",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:54.985416+00:00",
+        "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WCRFPUS2&f=W",
+        "rows": 2290,
+        "series": [
+          "WCRFPUS2"
+        ],
+        "min_event": "1983-01-08 05:00:00+00:00",
+        "max_event": "2026-12-12 05:00:00+00:00"
+      }
+    ],
+    "weather": [
+      {
+        "source": "weather",
+        "sha256": "3c71d5868bb383e73e18ea376a7e3c05beb53594d57e2da83c6fe50c6c94c146",
+        "run_id": "3c71d5868bb383e73e18ea376a7e3c05beb53594d57e2da83c6fe50c6c94c146",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:56.338815+00:00",
+        "source_url": "https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/2020/UtilityGas.Heating.txt",
+        "rows": 3660,
+        "series": [
+          "CPC:CONUS:utility_gas:HDD65",
+          "CPC:EAST_NORTH_CENTRAL:utility_gas:HDD65",
+          "CPC:EAST_SOUTH_CENTRAL:utility_gas:HDD65",
+          "CPC:MIDDLE_ATLANTIC:utility_gas:HDD65",
+          "CPC:MOUNTAIN:utility_gas:HDD65",
+          "CPC:NEW_ENGLAND:utility_gas:HDD65",
+          "CPC:PACIFIC:utility_gas:HDD65",
+          "CPC:SOUTH_ATLANTIC:utility_gas:HDD65",
+          "CPC:WEST_NORTH_CENTRAL:utility_gas:HDD65",
+          "CPC:WEST_SOUTH_CENTRAL:utility_gas:HDD65"
+        ],
+        "min_event": "2020-01-03 00:00:00+00:00",
+        "max_event": "2021-01-02 00:00:00+00:00"
+      },
+      {
+        "source": "weather",
+        "sha256": "64eb6d49f3b29bb4ff6b43c598c2db36881cb2ad129510e5f92d7eaf209b0ca9",
+        "run_id": "64eb6d49f3b29bb4ff6b43c598c2db36881cb2ad129510e5f92d7eaf209b0ca9",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:57.213112+00:00",
+        "source_url": "https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/2020/Population.Heating.txt",
+        "rows": 3660,
+        "series": [
+          "CPC:CONUS:population:HDD65",
+          "CPC:EAST_NORTH_CENTRAL:population:HDD65",
+          "CPC:EAST_SOUTH_CENTRAL:population:HDD65",
+          "CPC:MIDDLE_ATLANTIC:population:HDD65",
+          "CPC:MOUNTAIN:population:HDD65",
+          "CPC:NEW_ENGLAND:population:HDD65",
+          "CPC:PACIFIC:population:HDD65",
+          "CPC:SOUTH_ATLANTIC:population:HDD65",
+          "CPC:WEST_NORTH_CENTRAL:population:HDD65",
+          "CPC:WEST_SOUTH_CENTRAL:population:HDD65"
+        ],
+        "min_event": "2020-01-03 00:00:00+00:00",
+        "max_event": "2021-01-02 00:00:00+00:00"
+      },
+      {
+        "source": "weather",
+        "sha256": "ad648b452c277122d1d5d968488a7d8bd0e1180a123a2fd697b1eed1a189414c",
+        "run_id": "ad648b452c277122d1d5d968488a7d8bd0e1180a123a2fd697b1eed1a189414c",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:58.549297+00:00",
+        "source_url": "https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/2020/Population.Cooling.txt",
+        "rows": 3660,
+        "series": [
+          "CPC:CONUS:population:CDD65",
+          "CPC:EAST_NORTH_CENTRAL:population:CDD65",
+          "CPC:EAST_SOUTH_CENTRAL:population:CDD65",
+          "CPC:MIDDLE_ATLANTIC:population:CDD65",
+          "CPC:MOUNTAIN:population:CDD65",
+          "CPC:NEW_ENGLAND:population:CDD65",
+          "CPC:PACIFIC:population:CDD65",
+          "CPC:SOUTH_ATLANTIC:population:CDD65",
+          "CPC:WEST_NORTH_CENTRAL:population:CDD65",
+          "CPC:WEST_SOUTH_CENTRAL:population:CDD65"
+        ],
+        "min_event": "2020-01-03 00:00:00+00:00",
+        "max_event": "2021-01-02 00:00:00+00:00"
+      }
+    ],
+    "eia_gas_release": [
+      {
+        "source": "eia_gas_release",
+        "sha256": "83953345e16612957a1b6edb4aef9d824cac1d5c1fb5fcf50a00d9a53af853aa",
+        "run_id": "83953345e16612957a1b6edb4aef9d824cac1d5c1fb5fcf50a00d9a53af853aa",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:19:55.679285+00:00",
+        "source_url": "https://ir.eia.gov/ngs/wngsr.json",
+        "rows": 3,
+        "series": [
+          "WNGSR:LOWER48:storage"
+        ],
+        "min_event": "2025-12-12 05:00:00+00:00",
+        "max_event": "2026-12-12 05:00:00+00:00"
+      }
+    ],
+    "eia_wpsr_archive": [
+      {
+        "source": "eia_wpsr_archive",
+        "sha256": "20f6d312f4e2459863ebe8ce5f3d7fd09ed2932cd6b4cf0bd6ff72d39e7f1d60",
+        "run_id": "20f6d312f4e2459863ebe8ce5f3d7fd09ed2932cd6b4cf0bd6ff72d39e7f1d60",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:26:36.011936+00:00",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2020/2020_04_22/csv/table4.csv",
+        "rows": 2,
+        "series": [
+          "WPSR:commercial_crude"
+        ],
+        "min_event": "2020-04-11 04:00:00+00:00",
+        "max_event": "2020-04-18 04:00:00+00:00"
+      },
+      {
+        "source": "eia_wpsr_archive",
+        "sha256": "c8892a2f596dc2d7c830f00270d5da0499d7cf3e740b9ffefff7fcc64dc5cf26",
+        "run_id": "c8892a2f596dc2d7c830f00270d5da0499d7cf3e740b9ffefff7fcc64dc5cf26",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:26:36.085533+00:00",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2020/2020_04_29/csv/table4.csv",
+        "rows": 2,
+        "series": [
+          "WPSR:commercial_crude"
+        ],
+        "min_event": "2020-04-18 04:00:00+00:00",
+        "max_event": "2020-04-25 04:00:00+00:00"
+      },
+      {
+        "source": "eia_wpsr_archive",
+        "sha256": "ca5b0a93bc4d1fe6b257b75625c1a72b77f798c17a9dcbc576757ecbfdfce083",
+        "run_id": "ca5b0a93bc4d1fe6b257b75625c1a72b77f798c17a9dcbc576757ecbfdfce083",
+        "version": 1,
+        "retrieved_at": "2026-12-18T21:26:35.857424+00:00",
+        "source_url": "https://www.eia.gov/petroleum/supply/weekly/archive/2020/2020_04_15/csv/table4.csv",
+        "rows": 2,
+        "series": [
+          "WPSR:commercial_crude"
+        ],
+        "min_event": "2020-04-04 04:00:00+00:00",
+        "max_event": "2020-04-11 04:00:00+00:00"
+      }
+    ]
+  }
+}

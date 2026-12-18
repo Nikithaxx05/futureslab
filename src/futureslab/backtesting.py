@@ -30,6 +30,7 @@ def backtest(
     lookback: int = 20,
     initial: float = 100_000,
     trade_start: date | None = None,
+    next_sessions: dict[date, date] | None = None,
 ) -> tuple[list[dict], list[dict]]:
     if strategy not in {"carry", "momentum", "long"} or lookback < 1 or units < 1 or initial <= 0:
         raise ValueError("Invalid backtest parameters")
@@ -70,7 +71,10 @@ def backtest(
                 mark = day.marks.get(symbol)
                 if mark is None:
                     raise ValueError(f"No execution mark for {symbol} on {day.date}")
-                if not mark.contract.eligible(day.date, rule.buffer):
+                next_day = next_sessions.get(day.date) if next_sessions is not None else None
+                if not mark.contract.eligible(day.date, rule.buffer) or (
+                    next_day is not None and not mark.contract.eligible(next_day, 0)
+                ):
                     quantity = 0
                 change = quantity - holdings.get(symbol, 0)
                 if change:

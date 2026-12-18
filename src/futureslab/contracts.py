@@ -46,7 +46,7 @@ class Quote:
     contract: Contract
     session: date
     settlement: float
-    volume: int
+    volume: int | None
     event_at: datetime
     available_at: datetime
     ingested_at: datetime

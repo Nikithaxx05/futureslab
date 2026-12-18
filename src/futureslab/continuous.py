@@ -1,7 +1,7 @@
 """Session-scoped PIT quote selection, term structures, and analytical rolls."""
 
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from math import log
 
@@ -17,6 +17,7 @@ class Session:
     barrier: datetime
     marks: dict[str, Quote]
     known: dict[str, Quote]
+    prior_known: dict[str, Quote] = field(default_factory=dict)
 
 
 def sessions(
@@ -29,6 +30,7 @@ def sessions(
     for quote in quotes:
         contract = quote.contract
         grouped[(contract.exchange, contract.root), quote.session].append(quote)
+    previous: dict[Market, list[Quote]] = {}
     for (market, day), records in sorted(grouped.items()):
         events = {q.event_at for q in records}
         if len(events) != 1:
@@ -42,7 +44,15 @@ def sessions(
             marks.setdefault(symbol, q)
             if q.available_at <= decision and (mode == "market" or q.ingested_at <= decision):
                 known[symbol] = q
-        result[market].append(Session(day, decision, barrier, marks, known))
+        prior_known = {
+            q.contract.symbol: q
+            for q in previous.get(market, [])
+            if q.available_at <= decision and (mode == "market" or q.ingested_at <= decision)
+        }
+        result[market].append(Session(day, decision, barrier, marks, known, prior_known))
+        previous[market] = sorted(
+            records, key=lambda q: (q.available_at, q.ingested_at, q.revision)
+        )
     return dict(result)
 
 
@@ -91,6 +101,7 @@ class RollRule:
     active: str | None = None
     candidate: str | None = None
     count: int = 0
+    lagged_liquidity: bool = False
 
     def choose(self, session: Session) -> Quote | None:
         if self.buffer < 0 or self.persistence < 1:
@@ -99,6 +110,7 @@ class RollRule:
             raise ValueError("Unknown roll method")
         chain = eligible(session, self.buffer)
         if not chain:
+            self.candidate, self.count = None, 0
             return None
         current = next((q for q in chain if q.contract.symbol == self.active), None)
         if current is None or self.method == "calendar":
@@ -107,8 +119,13 @@ class RollRule:
             return chain[0]
         index = chain.index(current)
         successor = chain[index + 1] if index + 1 < len(chain) else None
-        old_activity = getattr(current, self.method)
-        new_activity = getattr(successor, self.method) if successor else None
+        if self.lagged_liquidity:
+            old_stat = session.prior_known.get(current.contract.symbol)
+            new_stat = session.prior_known.get(successor.contract.symbol) if successor else None
+        else:
+            old_stat, new_stat = current, successor
+        old_activity = getattr(old_stat, self.method, None)
+        new_activity = getattr(new_stat, self.method, None)
         if (
             successor
             and new_activity is not None

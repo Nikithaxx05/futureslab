@@ -1,47 +1,42 @@
 # FuturesLab
 
-FuturesLab is a local, point-in-time commodity futures engineering demonstration. It preserves source snapshots, constructs curves from individual-expiry quotes, and tests whether daily futures P&L can be reproduced without using data which arrived after the decision. Futures examples use deterministic synthetic contracts. A NOAA station ingestion run verifies the external weather workflow.
+Energy futures research can mistake a change in the quoted contract for a trading return, or use an inventory revision that arrived after a decision. FuturesLab keeps the original data and timestamps, builds curves from dated contracts, and reconciles position-level cash flows separately from continuous prices.
 
 ```mermaid
 flowchart LR
-    A[Licensed quotes, NOAA, EIA] --> B[Bronze snapshots and hashes]
-    B --> C[Silver Parquet and quality findings]
+    A[EIA, NOAA and licensed exchange data] --> B[Checksummed source snapshots]
+    B --> C[Validated Parquet and vintages]
     C --> D[As-of selection and contract eligibility]
-    D --> E[Gold curves, adjusted prices and signals]
+    D --> E[Curves and continuous prices]
     D --> F[Next-settlement ledger and P&L]
 ```
 
-## Quick start
+## Verified evidence
+
+| Input | Research use |
+|---|---|
+| Published April 2020 NYMEX WTI event | In a retrospective May-to-June stitch, a naive $2.16/bbl gain included a $58.06/bbl switch gap. A long May contract held across the interval lost $55,900 gross. |
+| EIA energy fundamentals | Ingested public crude inventories, production and Lower 48 gas storage. Source versions are preserved. Dated original WPSR vintages support daily availability comparisons. |
+| NOAA CPC | Imported 10,980 regional observations across three degree-day products in 2020. Historical files lack verified dissemination timestamps. |
+| Synthetic panels | Exercise roll construction, next-settlement execution, late liquidity, revision selection and interrupted publication. |
+
+[Phase 2 findings, methods, coverage and benchmark evidence](reports/phase2.md)
+
+[WTI event](reports/figures/phase2-wti-event.png) · [Regional heating demand proxy](reports/figures/phase2-regional-hdd.png) · [Synthetic roll construction](reports/figures/synthetic_futures-SIM-SIM0-calendar-market-buffer5-continuity.png)
+
+## Reproduce
 
 ```bash
 uv sync --locked --extra dev
-uv run futureslab demo
-uv run futureslab report
 make check
-make benchmark
+uv run futureslab demo
+uv run python -m futureslab.energy_case
+uv run python -m futureslab.energy_sources --data-dir data/phase2/public --weather-year 2020
+uv run python benchmarks/phase2.py
 ```
 
-Generated data and figures are under `data/`. Inspect the [research report](reports/research.md), [benchmark measurements](reports/benchmarks.json), and [technical audit](reports/audit.md) for scope and measured results.
+The engineering demo runs offline. The public ingestion needs network access. The licensed Databento workflow starts with a cost estimate and requires a reviewed contract/session crosswalk. Restricted source files stay under ignored local data directories. [Data setup and acquisition](docs/phase2-acquisition.md)
 
-## Real-data paths
+The April event gives a narrow empirical accounting check. A broader timestamped CL/NG settlement-and-liquidity panel, executable fills, and a production-grade contract master remain open. Strategy metrics from the offline demo reflect synthetic inputs.
 
-```bash
-uv run futureslab ingest --source weather
-uv run futureslab ingest --source fundamentals
-uv run futureslab ingest --source futures --file /path/to/licensed-quotes.parquet
-uv run futureslab validate
-uv run futureslab --config configs/demo.toml build-continuous
-uv run futureslab build-curves
-uv run futureslab build-features
-uv run futureslab backtest --strategy carry --market NYMEX:CL
-```
-
-Export `EIA_API_KEY` before using the fundamentals adapter. See the [data dictionary](docs/data_dictionary.md) for quote fields and [data feasibility notes](docs/data_feasibility.md) for source limitations. The [as-of SQL example](sql/as_of.sql) runs against the offline demonstration.
-
-The simulator assumes fills at the next observed settlement, models explicit per-contract costs and reports independent market sleeves. Review [limitations](docs/limitations.md) before interpreting the outputs.
-
-## Local evidence
-
-The offline demo processed 2,434 synthetic futures quotes across 30 simulated contracts. The live NOAA archive was downloaded and imported into 172,916 derived feature rows. The final-vintage leakage experiment changed two of three historical feature values. The recorded local runs passed 19 tests on both Python 3.11 and 3.13 and measured 86% branch-enabled package coverage, including 91% for continuous construction and 86% for backtesting. [Coverage artifact](reports/coverage.json)
-
-On the 29,504-quote synthetic workload, median ingest took 2.02 seconds and median contract-level backtesting took 82.5 milliseconds. [Benchmark details](reports/benchmarks.json)
+[Contributor guide and exercises](docs/contributing.md) · [Technical interview guide](docs/phase2-interview.md) · [Phase 1 baseline](reports/research.md)

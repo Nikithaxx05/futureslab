@@ -1,0 +1,125 @@
+{
+  "method": "one warm-up, three repetitions, one process per scale; DuckDB 2 threads",
+  "hardware": "MacBookAir10,1 / Apple M1 / 8 GiB",
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "python": "3.11.16",
+  "duckdb": "1.5.0",
+  "polars": "1.39.0",
+  "results": [
+    {
+      "synthetic_rows": 10000,
+      "stages": {
+        "parquet_write": {
+          "median_ms": 0.788,
+          "samples_ms": [
+            0.788,
+            0.836,
+            0.583
+          ]
+        },
+        "polars_latest_revision": {
+          "median_ms": 1.013,
+          "samples_ms": [
+            1.018,
+            0.917,
+            1.013
+          ]
+        },
+        "duckdb_asof_batch": {
+          "median_ms": 2.682,
+          "samples_ms": [
+            3.17,
+            2.682,
+            2.466
+          ]
+        },
+        "session_cutoff": {
+          "median_ms": 13.992,
+          "samples_ms": [
+            13.963,
+            13.992,
+            14.154
+          ]
+        },
+        "continuous": {
+          "median_ms": 9.582,
+          "samples_ms": [
+            9.613,
+            9.536,
+            9.582
+          ]
+        },
+        "contract_backtest": {
+          "median_ms": 32.802,
+          "samples_ms": [
+            31.949,
+            55.84,
+            32.802
+          ]
+        }
+      },
+      "ledger_fixture_quotes": 12292,
+      "peak_process_mib": 222.09
+    },
+    {
+      "synthetic_rows": 100000,
+      "stages": {
+        "parquet_write": {
+          "median_ms": 3.539,
+          "samples_ms": [
+            3.539,
+            3.858,
+            3.198
+          ]
+        },
+        "polars_latest_revision": {
+          "median_ms": 4.786,
+          "samples_ms": [
+            4.786,
+            5.207,
+            4.068
+          ]
+        },
+        "duckdb_asof_batch": {
+          "median_ms": 8.875,
+          "samples_ms": [
+            13.997,
+            8.875,
+            8.873
+          ]
+        }
+      },
+      "peak_process_mib": 275.25
+    },
+    {
+      "synthetic_rows": 1000000,
+      "stages": {
+        "parquet_write": {
+          "median_ms": 13.28,
+          "samples_ms": [
+            12.567,
+            13.28,
+            13.827
+          ]
+        },
+        "polars_latest_revision": {
+          "median_ms": 35.087,
+          "samples_ms": [
+            44.307,
+            34.215,
+            35.087
+          ]
+        },
+        "duckdb_asof_batch": {
+          "median_ms": 68.269,
+          "samples_ms": [
+            65.079,
+            68.269,
+            68.751
+          ]
+        }
+      },
+      "peak_process_mib": 584.59
+    }
+  ]
+}
