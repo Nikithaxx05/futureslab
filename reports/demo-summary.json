@@ -1,0 +1,1545 @@
+{
+  "data": "synthetic",
+  "quotes": 2434,
+  "contracts": 30,
+  "markets": 2,
+  "leakage": {
+    "naive_final_vintage": [
+      -8.0,
+      -8.0,
+      -8.0
+    ],
+    "point_in_time": [
+      null,
+      10.0,
+      -8.0
+    ],
+    "changed_decisions": 2
+  },
+  "strategies": {
+    "('SIM', 'SIM0')": {
+      "long-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.029361209444818903,
+          "annualized_volatility": 0.007123774513449428,
+          "sharpe_rf_zero": -4.179516687557355,
+          "max_drawdown": -0.020535144605170474,
+          "gross_pnl": -1421.0465719079075,
+          "net_pnl": -1502.296571907907,
+          "cost": 81.25,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.038256304171151,
+          "annualized_volatility": 0.007380582407741675,
+          "sharpe_rf_zero": 5.090692676284239,
+          "max_drawdown": -0.005864301750465151,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 943.6323565418402,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.0069386284099719475,
+          "annualized_volatility": 0.0062068164393987825,
+          "sharpe_rf_zero": 1.1171150707768107,
+          "max_drawdown": -0.006186178596914393,
+          "gross_pnl": 215.01635784103001,
+          "net_pnl": 177.51635784103001,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.02778425564852771,
+          "annualized_volatility": 0.007128876553009397,
+          "sharpe_rf_zero": -3.9488336949901637,
+          "max_drawdown": -0.01990993004170416,
+          "gross_pnl": -1421.0465719079075,
+          "net_pnl": -1421.0465719079075,
+          "cost": 0.0,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03976553997482779,
+          "annualized_volatility": 0.007339031085359925,
+          "sharpe_rf_zero": 5.317427555010751,
+          "max_drawdown": -0.005733246779085155,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 981.1323565418402,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.00839889837724539,
+          "annualized_volatility": 0.006175570930431839,
+          "sharpe_rf_zero": 1.3574030228625626,
+          "max_drawdown": -0.006053247728041833,
+          "gross_pnl": 215.01635784103001,
+          "net_pnl": 215.01635784103001,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.03093690357785306,
+          "annualized_volatility": 0.0071314815579914224,
+          "sharpe_rf_zero": -4.402782106212181,
+          "max_drawdown": -0.021160592355503383,
+          "gross_pnl": -1421.0465719079075,
+          "net_pnl": -1583.546571907907,
+          "cost": 162.5,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.036746215367617685,
+          "annualized_volatility": 0.007433688290460283,
+          "sharpe_rf_zero": 4.858549948959539,
+          "max_drawdown": -0.00599563543194459,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 906.1323565418402,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.005476442056226993,
+          "annualized_volatility": 0.006251692186435117,
+          "sharpe_rf_zero": 0.8766909094268363,
+          "max_drawdown": -0.006319427329857019,
+          "gross_pnl": 215.01635784103001,
+          "net_pnl": 140.01635784103001,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.03502661846434518,
+          "annualized_volatility": 0.007500287598548417,
+          "sharpe_rf_zero": -4.7497279493594355,
+          "max_drawdown": -0.024215261568574453,
+          "gross_pnl": -1700.9848300654467,
+          "net_pnl": -1794.7348300654467,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.041408817592550884,
+          "annualized_volatility": 0.007304712638142781,
+          "sharpe_rf_zero": 5.558596595451593,
+          "max_drawdown": -0.00546241959146887,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 1017.1995531200973,
+          "cost": 25.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.01777982384774135,
+          "annualized_volatility": 0.006483657984040122,
+          "sharpe_rf_zero": 2.7214453369224123,
+          "max_drawdown": -0.005309071692749967,
+          "gross_pnl": 489.56951079444343,
+          "net_pnl": 452.06951079444343,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.0332121760972538,
+          "annualized_volatility": 0.007474072566322729,
+          "sharpe_rf_zero": -4.515107632252798,
+          "max_drawdown": -0.023479210319333643,
+          "gross_pnl": -1700.9848300654467,
+          "net_pnl": -1700.9848300654467,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.04240126268067668,
+          "annualized_volatility": 0.00730042720701356,
+          "sharpe_rf_zero": 5.692352441854225,
+          "max_drawdown": -0.005455925577127818,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 1042.1995531200973,
+          "cost": 0.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.019241962165739812,
+          "annualized_volatility": 0.006472071101063966,
+          "sharpe_rf_zero": 2.948131440207553,
+          "max_drawdown": -0.005176896418870647,
+          "gross_pnl": 489.56951079444343,
+          "net_pnl": 489.56951079444343,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.03683938360913508,
+          "annualized_volatility": 0.007554746211558599,
+          "sharpe_rf_zero": -4.9642934315422105,
+          "max_drawdown": -0.024965125807463462,
+          "gross_pnl": -1700.9848300654467,
+          "net_pnl": -1888.4848300654467,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.040415182957412865,
+          "annualized_volatility": 0.007325869751233577,
+          "sharpe_rf_zero": 5.412240676909986,
+          "max_drawdown": -0.005554735206312111,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 992.1995531200973,
+          "cost": 50.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.016315744192276327,
+          "annualized_volatility": 0.006522799002462398,
+          "sharpe_rf_zero": 2.4844450903670077,
+          "max_drawdown": -0.005441563721935716,
+          "gross_pnl": 489.56951079444343,
+          "net_pnl": 414.5695107944432,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.004834721088742278,
+          "annualized_volatility": 0.007293549299299626,
+          "sharpe_rf_zero": -0.6608594558313581,
+          "max_drawdown": -0.011874097763080571,
+          "gross_pnl": -152.1159471674065,
+          "net_pnl": -245.86594716740643,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03776777287651556,
+          "annualized_volatility": 0.007288395154694948,
+          "sharpe_rf_zero": 5.090407383388823,
+          "max_drawdown": -0.005791555195272302,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 943.6323565418402,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.029056953807623742,
+          "annualized_volatility": 0.005888030282611806,
+          "sharpe_rf_zero": -5.004843930318157,
+          "max_drawdown": -0.010812797896717186,
+          "gross_pnl": -712.9912757848599,
+          "net_pnl": -762.9912757848599,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "carry-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.002992576084181686,
+          "annualized_volatility": 0.0073001185368718104,
+          "sharpe_rf_zero": -0.4069261762356734,
+          "max_drawdown": -0.011373887976855679,
+          "gross_pnl": -152.1159471674065,
+          "net_pnl": -152.1159471674065,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03925289412172228,
+          "annualized_volatility": 0.007246547391684419,
+          "sharpe_rf_zero": 5.317134226354112,
+          "max_drawdown": -0.00566150250624764,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 981.1323565418402,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.02713722367605853,
+          "annualized_volatility": 0.005883951441978121,
+          "sharpe_rf_zero": -4.672657648116455,
+          "max_drawdown": -0.010672215522349093,
+          "gross_pnl": -712.9912757848599,
+          "net_pnl": -712.9912757848599,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "carry-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.006675189690992678,
+          "annualized_volatility": 0.0073030815056759546,
+          "sharpe_rf_zero": -0.9134529621752285,
+          "max_drawdown": -0.01237474128969851,
+          "gross_pnl": -152.1159471674065,
+          "net_pnl": -339.6159471674065,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03628144587448401,
+          "annualized_volatility": 0.007341665061543671,
+          "sharpe_rf_zero": 4.858273421143682,
+          "max_drawdown": -0.005921913200634288,
+          "gross_pnl": 981.1323565418402,
+          "net_pnl": 906.1323565418402,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.030978871334132685,
+          "annualized_volatility": 0.005915485960574982,
+          "sharpe_rf_zero": -5.316497938364939,
+          "max_drawdown": -0.011000545888274815,
+          "gross_pnl": -712.9912757848599,
+          "net_pnl": -812.9912757848599,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "carry-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.0033248885997642086,
+          "annualized_volatility": 0.007668101150772799,
+          "sharpe_rf_zero": -0.43051568545105534,
+          "max_drawdown": -0.011455815672496539,
+          "gross_pnl": -62.77161062834176,
+          "net_pnl": -169.02161062834176,
+          "cost": 106.25,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.04072441745867872,
+          "annualized_volatility": 0.007186735833198636,
+          "sharpe_rf_zero": 5.558239895287304,
+          "max_drawdown": -0.005374836477815337,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 1017.1995531200973,
+          "cost": 25.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.037201730533634625,
+          "annualized_volatility": 0.006197540216529107,
+          "sharpe_rf_zero": -6.113652270772629,
+          "max_drawdown": -0.012910424250324626,
+          "gross_pnl": -931.3607021462406,
+          "net_pnl": -981.3607021462406,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "carry-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.0012354403319229101,
+          "annualized_volatility": 0.007719409337228871,
+          "sharpe_rf_zero": -0.15631269424504687,
+          "max_drawdown": -0.01083223676088707,
+          "gross_pnl": -62.77161062834176,
+          "net_pnl": -62.77161062834176,
+          "cost": 0.0,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.0416955785710853,
+          "annualized_volatility": 0.007181751560399914,
+          "sharpe_rf_zero": 5.691987454438009,
+          "max_drawdown": -0.005367887928590553,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 1042.1995531200973,
+          "cost": 0.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.035286235257136145,
+          "annualized_volatility": 0.006104182377748687,
+          "sharpe_rf_zero": -5.881693608387837,
+          "max_drawdown": -0.012643064116273361,
+          "gross_pnl": -931.3607021462406,
+          "net_pnl": -931.3607021462406,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "carry-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.0054121836737942575,
+          "annualized_volatility": 0.007647426545070429,
+          "sharpe_rf_zero": -0.7058337913304438,
+          "max_drawdown": -0.01207993511238159,
+          "gross_pnl": -62.77161062834176,
+          "net_pnl": -275.2716106283415,
+          "cost": 212.5,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03975186471226477,
+          "annualized_volatility": 0.0072083244538041664,
+          "sharpe_rf_zero": 5.4118922797275575,
+          "max_drawdown": -0.005466249690168734,
+          "gross_pnl": 1042.1995531200973,
+          "net_pnl": 992.1995531200973,
+          "cost": 50.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.039119383390029516,
+          "annualized_volatility": 0.006326362893975089,
+          "sharpe_rf_zero": -6.304133937351347,
+          "max_drawdown": -0.013178613752315327,
+          "gross_pnl": -931.3607021462406,
+          "net_pnl": -1031.3607021462403,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "momentum-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.03836542443106605,
+          "annualized_volatility": 0.006440984331920306,
+          "sharpe_rf_zero": 5.848664930202182,
+          "max_drawdown": -0.003638785739973005,
+          "gross_pnl": 2036.9185970155709,
+          "net_pnl": 1930.6685970155704,
+          "cost": 106.25,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.041689444751620064,
+          "annualized_volatility": 0.007135715908274496,
+          "sharpe_rf_zero": 5.727838122770009,
+          "max_drawdown": -0.0033350206826370243,
+          "gross_pnl": 1112.8342060532361,
+          "net_pnl": 1062.8342060532361,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.03009172820506434,
+          "annualized_volatility": 0.005717900402335999,
+          "sharpe_rf_zero": 5.188214344835106,
+          "max_drawdown": -0.0028585699844536627,
+          "gross_pnl": 853.1377746112705,
+          "net_pnl": 790.6377746112707,
+          "cost": 62.5,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04049740907985311,
+          "annualized_volatility": 0.00633108793559688,
+          "sharpe_rf_zero": 6.2741008485676675,
+          "max_drawdown": -0.003451285739972887,
+          "gross_pnl": 2036.9185970155709,
+          "net_pnl": 2036.9185970155709,
+          "cost": 0.0,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.04363587101251487,
+          "annualized_volatility": 0.007000608645919328,
+          "sharpe_rf_zero": 6.104951972523968,
+          "max_drawdown": -0.003209297876777484,
+          "gross_pnl": 1112.8342060532361,
+          "net_pnl": 1112.8342060532361,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.032448982310897545,
+          "annualized_volatility": 0.005590128968415888,
+          "sharpe_rf_zero": 5.715617478284319,
+          "max_drawdown": -0.002733441487669963,
+          "gross_pnl": 853.1377746112705,
+          "net_pnl": 853.1377746112705,
+          "cost": 0.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.03623559157600975,
+          "annualized_volatility": 0.006573457284393085,
+          "sharpe_rf_zero": 5.4185292484668715,
+          "max_drawdown": -0.003826285739973012,
+          "gross_pnl": 2036.9185970155709,
+          "net_pnl": 1824.41859701557,
+          "cost": 212.5,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03974167443500609,
+          "annualized_volatility": 0.00728750237737402,
+          "sharpe_rf_zero": 5.351825117944505,
+          "max_drawdown": -0.0034610945814976812,
+          "gross_pnl": 1112.8342060532361,
+          "net_pnl": 1012.8342060532361,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.027731325291102005,
+          "annualized_volatility": 0.005874310194344622,
+          "sharpe_rf_zero": 4.659653084413215,
+          "max_drawdown": -0.0030299399168169927,
+          "gross_pnl": 853.1377746112705,
+          "net_pnl": 728.137774611271,
+          "cost": 125.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04743572887558711,
+          "annualized_volatility": 0.006474450473204804,
+          "sharpe_rf_zero": 7.1620077578493735,
+          "max_drawdown": -0.003632524233873391,
+          "gross_pnl": 2488.2085130098176,
+          "net_pnl": 2381.9585130098176,
+          "cost": 106.25,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03673603540466286,
+          "annualized_volatility": 0.007208497542611957,
+          "sharpe_rf_zero": 5.00874185925088,
+          "max_drawdown": -0.0037381404190816037,
+          "gross_pnl": 992.3855813666548,
+          "net_pnl": 942.3855813666551,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.03173890886826425,
+          "annualized_volatility": 0.006017513072842826,
+          "sharpe_rf_zero": 5.195734694159565,
+          "max_drawdown": -0.003284490692109121,
+          "gross_pnl": 886.0959973098477,
+          "net_pnl": 836.0959973098477,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "momentum-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04957685234751974,
+          "annualized_volatility": 0.0064392934311769375,
+          "sharpe_rf_zero": 7.518261780595121,
+          "max_drawdown": -0.003445024233873606,
+          "gross_pnl": 2488.2085130098176,
+          "net_pnl": 2488.2085130098176,
+          "cost": 0.0,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03867214110965489,
+          "annualized_volatility": 0.007081314536685924,
+          "sharpe_rf_zero": 5.362089424235507,
+          "max_drawdown": -0.0036124260707459666,
+          "gross_pnl": 992.3855813666548,
+          "net_pnl": 992.3855813666548,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.03360888634943371,
+          "annualized_volatility": 0.0059339547588791,
+          "sharpe_rf_zero": 5.574014932150721,
+          "max_drawdown": -0.003038764561580254,
+          "gross_pnl": 886.0959973098477,
+          "net_pnl": 886.0959973098477,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "momentum-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.0452967569003504,
+          "annualized_volatility": 0.006545415563567076,
+          "sharpe_rf_zero": 6.77206266394035,
+          "max_drawdown": -0.003820024233873398,
+          "gross_pnl": 2488.2085130098176,
+          "net_pnl": 2275.7085130098176,
+          "cost": 212.5,
+          "turnover": 17,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.03479860907775767,
+          "annualized_volatility": 0.00736433659167756,
+          "sharpe_rf_zero": 4.648869234767601,
+          "max_drawdown": -0.003864115703691162,
+          "gross_pnl": 992.3855813666548,
+          "net_pnl": 892.3855813666551,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.029865790233818412,
+          "annualized_volatility": 0.006135686318660933,
+          "sharpe_rf_zero": 4.799584212312182,
+          "max_drawdown": -0.0035310168869894243,
+          "gross_pnl": 886.0959973098477,
+          "net_pnl": 786.0959973098477,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 7
+        }
+      },
+      "momentum-walk-forward": {
+        "folds": [
+          {
+            "split": "validation",
+            "start": "2023-06-29",
+            "end": "2023-08-11",
+            "training_sessions": 128,
+            "training_net_pnl": {
+              "5": 3937.9130713843188,
+              "20": 1930.6685970155704,
+              "60": -1434.9152349131168
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 32,
+              "annualized_return": 0.0922946182344846,
+              "annualized_volatility": 0.005990037367213875,
+              "sharpe_rf_zero": 14.743392437687916,
+              "max_drawdown": -0.0004819780532813178,
+              "gross_pnl": 1158.5809921623909,
+              "net_pnl": 1127.3309921623909,
+              "cost": 31.25,
+              "turnover": 5,
+              "trade_lines": 4
+            }
+          },
+          {
+            "split": "validation",
+            "start": "2023-08-14",
+            "end": "2023-09-26",
+            "training_sessions": 160,
+            "training_net_pnl": {
+              "5": 5090.121642569405,
+              "20": 2643.731536599385,
+              "60": -2539.3193137881512
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 32,
+              "annualized_return": 0.06547282636440221,
+              "annualized_volatility": 0.00468527685363045,
+              "sharpe_rf_zero": 13.53970744448062,
+              "max_drawdown": -0.0004474891647776591,
+              "gross_pnl": 852.3178273569299,
+              "net_pnl": 808.5678273569299,
+              "cost": 43.75,
+              "turnover": 7,
+              "trade_lines": 6
+            }
+          },
+          {
+            "split": "test",
+            "start": "2023-09-27",
+            "end": "2023-12-26",
+            "training_sessions": 192,
+            "training_net_pnl": {
+              "5": 6025.249806938219,
+              "20": 2993.502803068806,
+              "60": -3128.3742625007003
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 65,
+              "annualized_return": 0.06616982181806774,
+              "annualized_volatility": 0.004535981127886034,
+              "sharpe_rf_zero": 14.129444137967564,
+              "max_drawdown": -0.0007487242813180028,
+              "gross_pnl": 1722.6488825920233,
+              "net_pnl": 1666.3988825920233,
+              "cost": 56.25,
+              "turnover": 9,
+              "trade_lines": 8
+            }
+          }
+        ]
+      }
+    },
+    "('SIM', 'SIM1')": {
+      "long-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.03630207703167132,
+          "annualized_volatility": 0.006726637566289382,
+          "sharpe_rf_zero": -5.493417099822429,
+          "max_drawdown": -0.0200836816884431,
+          "gross_pnl": -1779.4381289170476,
+          "net_pnl": -1860.6881289170476,
+          "cost": 81.25,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.010006172153474768,
+          "annualized_volatility": 0.008865263830330629,
+          "sharpe_rf_zero": 1.1274699237229397,
+          "max_drawdown": -0.01271122475965547,
+          "gross_pnl": 285.9710544911574,
+          "net_pnl": 248.47105449115742,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.008570449480614695,
+          "annualized_volatility": 0.007210100695004259,
+          "sharpe_rf_zero": -1.1902248238738158,
+          "max_drawdown": -0.010284553835391175,
+          "gross_pnl": -180.69425262102777,
+          "net_pnl": -218.19425262102777,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.034730679820546784,
+          "annualized_volatility": 0.006750276078344013,
+          "sharpe_rf_zero": -5.2328287106800895,
+          "max_drawdown": -0.01933263696864229,
+          "gross_pnl": -1779.4381289170476,
+          "net_pnl": -1779.4381289170476,
+          "cost": 0.0,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.011513223096554226,
+          "annualized_volatility": 0.008846877719912234,
+          "sharpe_rf_zero": 1.2983370561212473,
+          "max_drawdown": -0.012448646983256872,
+          "gross_pnl": 285.9710544911574,
+          "net_pnl": 285.9710544911574,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.007092843101392576,
+          "annualized_volatility": 0.007165417781250243,
+          "sharpe_rf_zero": -0.9898562788206794,
+          "max_drawdown": -0.0101438318215743,
+          "gross_pnl": -180.69425262102777,
+          "net_pnl": -180.69425262102777,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.03787221443603761,
+          "annualized_volatility": 0.00671667564076425,
+          "sharpe_rf_zero": -5.744308992781182,
+          "max_drawdown": -0.020834820274256205,
+          "gross_pnl": -1779.4381289170476,
+          "net_pnl": -1941.9381289170476,
+          "cost": 162.5,
+          "turnover": 13,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.008498303658210915,
+          "annualized_volatility": 0.008893463466406694,
+          "sharpe_rf_zero": 0.9559228944659981,
+          "max_drawdown": -0.012974297041430827,
+          "gross_pnl": 285.9710544911574,
+          "net_pnl": 210.97105449115742,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.010049988705678081,
+          "annualized_volatility": 0.00726662417603144,
+          "sharpe_rf_zero": -1.3864245230211776,
+          "max_drawdown": -0.010443080705732521,
+          "gross_pnl": -180.69425262102777,
+          "net_pnl": -255.69425262102777,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.04336329711636111,
+          "annualized_volatility": 0.006936688156442045,
+          "sharpe_rf_zero": -6.386881136859448,
+          "max_drawdown": -0.023622258698836274,
+          "gross_pnl": -2132.8498597405223,
+          "net_pnl": -2226.5998597405223,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.019483926402071416,
+          "annualized_volatility": 0.008919230628061745,
+          "sharpe_rf_zero": 2.1679483699923567,
+          "max_drawdown": -0.012039002516236241,
+          "gross_pnl": 505.33508816286337,
+          "net_pnl": 480.33508816286337,
+          "cost": 25.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.008722371046510191,
+          "annualized_volatility": 0.007479634847410048,
+          "sharpe_rf_zero": -1.167561177185963,
+          "max_drawdown": -0.011399710041247735,
+          "gross_pnl": -184.27204899976607,
+          "net_pnl": -221.77204899976613,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.04155658139117424,
+          "annualized_volatility": 0.006929157025275225,
+          "sharpe_rf_zero": -6.121574145805755,
+          "max_drawdown": -0.02299305728306167,
+          "gross_pnl": -2132.8498597405223,
+          "net_pnl": -2132.8498597405223,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.020485906966068557,
+          "annualized_volatility": 0.00889749555898265,
+          "sharpe_rf_zero": 2.2836388548162305,
+          "max_drawdown": -0.011900598328037693,
+          "gross_pnl": 505.33508816286337,
+          "net_pnl": 505.33508816286337,
+          "cost": 0.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.007242734720699362,
+          "annualized_volatility": 0.007505216437321344,
+          "sharpe_rf_zero": -0.9648285962198783,
+          "max_drawdown": -0.011257335068847962,
+          "gross_pnl": -184.27204899976607,
+          "net_pnl": -184.27204899976607,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "long-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.045168335388227954,
+          "annualized_volatility": 0.006975320569505649,
+          "sharpe_rf_zero": -6.622181335186279,
+          "max_drawdown": -0.02426440123676965,
+          "gross_pnl": -2132.8498597405223,
+          "net_pnl": -2320.3498597405214,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 15
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.018480758748361747,
+          "annualized_volatility": 0.008954798544523607,
+          "sharpe_rf_zero": 2.0494253275560257,
+          "max_drawdown": -0.012177702753114472,
+          "gross_pnl": 505.33508816286337,
+          "net_pnl": 455.33508816286337,
+          "cost": 50.0,
+          "turnover": 4,
+          "trade_lines": 4
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": -0.010203945247332813,
+          "annualized_volatility": 0.00747810006601096,
+          "sharpe_rf_zero": -1.3678092696433855,
+          "max_drawdown": -0.011542498398505963,
+          "gross_pnl": -184.27204899976607,
+          "net_pnl": -259.2720489997661,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.007959818455929413,
+          "annualized_volatility": 0.0070012922581464375,
+          "sharpe_rf_zero": -1.1379649291809204,
+          "max_drawdown": -0.02175352214925752,
+          "gross_pnl": -311.35317355026797,
+          "net_pnl": -405.1031735502679,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.10732095134549358,
+          "annualized_volatility": 0.005772451604473818,
+          "sharpe_rf_zero": 17.66676631590163,
+          "max_drawdown": -0.0007774150133044166,
+          "gross_pnl": 2662.2238845846323,
+          "net_pnl": 2612.2238845846323,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.005442604070114099,
+          "annualized_volatility": 0.006925255756531585,
+          "sharpe_rf_zero": 0.7871926841407813,
+          "max_drawdown": -0.009569351366888634,
+          "gross_pnl": 180.69425262102777,
+          "net_pnl": 143.19425262102777,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.006120520900899096,
+          "annualized_volatility": 0.006979445835038276,
+          "sharpe_rf_zero": -0.8761568962273528,
+          "max_drawdown": -0.021132356764988147,
+          "gross_pnl": -311.35317355026797,
+          "net_pnl": -311.35317355026797,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.10934849287954185,
+          "annualized_volatility": 0.005687886068391206,
+          "sharpe_rf_zero": 18.25110078039174,
+          "max_drawdown": -0.0005296032650906612,
+          "gross_pnl": 2662.2238845846323,
+          "net_pnl": 2662.2238845846323,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.006861873336998725,
+          "annualized_volatility": 0.006935793268222511,
+          "sharpe_rf_zero": 0.9893904871605436,
+          "max_drawdown": -0.009311973800253392,
+          "gross_pnl": 180.69425262102777,
+          "net_pnl": 180.69425262102777,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.009797439524960372,
+          "annualized_volatility": 0.007039725011661942,
+          "sharpe_rf_zero": -1.395079357510936,
+          "max_drawdown": -0.022375069463047126,
+          "gross_pnl": -311.35317355026797,
+          "net_pnl": -498.8531735502679,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 14
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.1052923627946698,
+          "annualized_volatility": 0.005879689889183169,
+          "sharpe_rf_zero": 17.03266274927044,
+          "max_drawdown": -0.0010257481277550218,
+          "gross_pnl": 2662.2238845846323,
+          "net_pnl": 2562.2238845846323,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 7
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.0040208282860658695,
+          "annualized_volatility": 0.006926313638913944,
+          "sharpe_rf_zero": 0.5827647351588952,
+          "max_drawdown": -0.009827453031097222,
+          "gross_pnl": 180.69425262102777,
+          "net_pnl": 105.69425262102772,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.006180303656241781,
+          "annualized_volatility": 0.007276283001278474,
+          "sharpe_rf_zero": -0.8483923810434442,
+          "max_drawdown": -0.022435136741447037,
+          "gross_pnl": -208.14899023129817,
+          "net_pnl": -314.3989902312981,
+          "cost": 106.25,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.11277946967298669,
+          "annualized_volatility": 0.005579100053456359,
+          "sharpe_rf_zero": 19.160596026520654,
+          "max_drawdown": -0.0005918143435994505,
+          "gross_pnl": 2779.940978347193,
+          "net_pnl": 2742.440978347193,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 5
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.005566814162951461,
+          "annualized_volatility": 0.007319674929418504,
+          "sharpe_rf_zero": 0.7620294917743615,
+          "max_drawdown": -0.010175759263819195,
+          "gross_pnl": 184.27204899976607,
+          "net_pnl": 146.772048999766,
+          "cost": 37.5,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.004093801530441699,
+          "annualized_volatility": 0.007279120196825498,
+          "sharpe_rf_zero": -0.5599425038480592,
+          "max_drawdown": -0.021934806755081082,
+          "gross_pnl": -208.14899023129817,
+          "net_pnl": -208.14899023129817,
+          "cost": 0.0,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.11425772732159167,
+          "annualized_volatility": 0.005474388610251202,
+          "sharpe_rf_zero": 19.76959301276992,
+          "max_drawdown": -0.00046794724627485795,
+          "gross_pnl": 2779.940978347193,
+          "net_pnl": 2779.940978347193,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 5
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.006982980518693838,
+          "annualized_volatility": 0.007248829797064845,
+          "sharpe_rf_zero": 0.9635583319749271,
+          "max_drawdown": -0.010038522201374578,
+          "gross_pnl": 184.27204899976607,
+          "net_pnl": 184.27204899976607,
+          "cost": 0.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "carry-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": -0.008264652490162727,
+          "annualized_volatility": 0.0073057649986618765,
+          "sharpe_rf_zero": -1.132308882020836,
+          "max_drawdown": -0.022935896740519546,
+          "gross_pnl": -208.14899023129817,
+          "net_pnl": -420.6489902312984,
+          "cost": 212.5,
+          "turnover": 17,
+          "trade_lines": 16
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.11129952573092283,
+          "annualized_volatility": 0.005713026771886119,
+          "sharpe_rf_zero": 18.478510996746234,
+          "max_drawdown": -0.0007159720092236865,
+          "gross_pnl": 2779.940978347193,
+          "net_pnl": 2704.940978347193,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 5
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.004148151939284084,
+          "annualized_volatility": 0.007413200544779043,
+          "sharpe_rf_zero": 0.5620588787084575,
+          "max_drawdown": -0.010313415319414765,
+          "gross_pnl": 184.27204899976607,
+          "net_pnl": 109.27204899976607,
+          "cost": 75.0,
+          "turnover": 6,
+          "trade_lines": 6
+        }
+      },
+      "momentum-calendar-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04252576272087616,
+          "annualized_volatility": 0.005843960032332887,
+          "sharpe_rf_zero": 7.129885288882397,
+          "max_drawdown": -0.0030856697140736467,
+          "gross_pnl": 2231.6546257216587,
+          "net_pnl": 2137.9046257216587,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.07012437797700155,
+          "annualized_volatility": 0.007360908105075357,
+          "sharpe_rf_zero": 9.212267918523713,
+          "max_drawdown": -0.0029567918577064756,
+          "gross_pnl": 1835.7835991102647,
+          "net_pnl": 1773.2835991102647,
+          "cost": 62.5,
+          "turnover": 10,
+          "trade_lines": 8
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.03719994468533527,
+          "annualized_volatility": 0.006407843314433739,
+          "sharpe_rf_zero": 5.703568932403144,
+          "max_drawdown": -0.002788928188198314,
+          "gross_pnl": 1046.0793478869632,
+          "net_pnl": 983.5793478869631,
+          "cost": 62.5,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-calendar-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04441051701121412,
+          "annualized_volatility": 0.005753343206007124,
+          "sharpe_rf_zero": 7.5560917140171435,
+          "max_drawdown": -0.0028379383628738264,
+          "gross_pnl": 2231.6546257216587,
+          "net_pnl": 2231.6546257216587,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.07259261808272433,
+          "annualized_volatility": 0.007282702041860931,
+          "sharpe_rf_zero": 9.62754835619766,
+          "max_drawdown": -0.002711584347835694,
+          "gross_pnl": 1835.7835991102647,
+          "net_pnl": 1835.7835991102647,
+          "cost": 0.0,
+          "turnover": 10,
+          "trade_lines": 8
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.039537627000397535,
+          "annualized_volatility": 0.006326203873368036,
+          "sharpe_rf_zero": 6.133015099368087,
+          "max_drawdown": -0.0025448106920993308,
+          "gross_pnl": 1046.0793478869632,
+          "net_pnl": 1046.0793478869632,
+          "cost": 0.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-calendar-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.0406426835961462,
+          "annualized_volatility": 0.0059552986710754985,
+          "sharpe_rf_zero": 6.693068994451394,
+          "max_drawdown": -0.003333492943020211,
+          "gross_pnl": 2231.6546257216587,
+          "net_pnl": 2044.1546257216594,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.06765585417591846,
+          "annualized_volatility": 0.00746340057213979,
+          "sharpe_rf_zero": 8.776343528515106,
+          "max_drawdown": -0.0032025639571143794,
+          "gross_pnl": 1835.7835991102647,
+          "net_pnl": 1710.7835991102647,
+          "cost": 125.0,
+          "turnover": 10,
+          "trade_lines": 8
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.034859142368852014,
+          "annualized_volatility": 0.0065162649184767095,
+          "sharpe_rf_zero": 5.261994578775892,
+          "max_drawdown": -0.003033780041627021,
+          "gross_pnl": 1046.0793478869632,
+          "net_pnl": 921.0793478869631,
+          "cost": 125.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-volume-base": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04428888296794775,
+          "annualized_volatility": 0.006104598876794512,
+          "sharpe_rf_zero": 7.10257414038552,
+          "max_drawdown": -0.003538448953321671,
+          "gross_pnl": 2319.3569127600786,
+          "net_pnl": 2225.6069127600786,
+          "cost": 93.75,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.07221706418564078,
+          "annualized_volatility": 0.007455611916986441,
+          "sharpe_rf_zero": 9.357451378614423,
+          "max_drawdown": -0.0031782526978343384,
+          "gross_pnl": 1876.4202899825368,
+          "net_pnl": 1826.4202899825368,
+          "cost": 50.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.03962955682378522,
+          "annualized_volatility": 0.006695221685596102,
+          "sharpe_rf_zero": 5.808547415260477,
+          "max_drawdown": -0.0029332686394876184,
+          "gross_pnl": 1110.8216635428294,
+          "net_pnl": 1048.3216635428294,
+          "cost": 62.5,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-volume-zero": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04617520431725963,
+          "annualized_volatility": 0.006057265311450493,
+          "sharpe_rf_zero": 7.456019654116315,
+          "max_drawdown": -0.0034144337042529838,
+          "gross_pnl": 2319.3569127600786,
+          "net_pnl": 2319.3569127600786,
+          "cost": 0.0,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.07417736420517396,
+          "annualized_volatility": 0.007318593131398405,
+          "sharpe_rf_zero": 9.782158806980497,
+          "max_drawdown": -0.002933341575161341,
+          "gross_pnl": 1876.4202899825368,
+          "net_pnl": 1876.4202899825368,
+          "cost": 0.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.041969591872583534,
+          "annualized_volatility": 0.006597870323843603,
+          "sharpe_rf_zero": 6.234972165740187,
+          "max_drawdown": -0.00273876643166282,
+          "gross_pnl": 1110.8216635428294,
+          "net_pnl": 1110.8216635428294,
+          "cost": 0.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-volume-wide": {
+        "train": {
+          "sessions": 128,
+          "annualized_return": 0.04240423673931737,
+          "annualized_volatility": 0.006185003380460264,
+          "sharpe_rf_zero": 6.718218564576985,
+          "max_drawdown": -0.0036625101151278594,
+          "gross_pnl": 2319.3569127600786,
+          "net_pnl": 2131.8569127600786,
+          "cost": 187.5,
+          "turnover": 15,
+          "trade_lines": 13
+        },
+        "validation": {
+          "sessions": 64,
+          "annualized_return": 0.0702558427831339,
+          "annualized_volatility": 0.007619929055764906,
+          "sharpe_rf_zero": 8.91549553381083,
+          "max_drawdown": -0.003423726459434673,
+          "gross_pnl": 1876.4202899825368,
+          "net_pnl": 1776.4202899825368,
+          "cost": 100.0,
+          "turnover": 8,
+          "trade_lines": 6
+        },
+        "test": {
+          "sessions": 65,
+          "annualized_return": 0.037286965379881076,
+          "annualized_volatility": 0.006830381999335695,
+          "sharpe_rf_zero": 5.363424568932351,
+          "max_drawdown": -0.0031778489790755815,
+          "gross_pnl": 1110.8216635428294,
+          "net_pnl": 985.8216635428292,
+          "cost": 125.0,
+          "turnover": 10,
+          "trade_lines": 8
+        }
+      },
+      "momentum-walk-forward": {
+        "folds": [
+          {
+            "split": "validation",
+            "start": "2023-06-29",
+            "end": "2023-08-11",
+            "training_sessions": 128,
+            "training_net_pnl": {
+              "5": 3733.632122845901,
+              "20": 2137.9046257216587,
+              "60": -1768.1497126487186
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 32,
+              "annualized_return": 0.12238183103260103,
+              "annualized_volatility": 0.005736502229424558,
+              "sharpe_rf_zero": 20.133425634294944,
+              "max_drawdown": -6.249999999996536e-05,
+              "gross_pnl": 1495.6201566103605,
+              "net_pnl": 1476.8701566103605,
+              "cost": 18.75,
+              "turnover": 3,
+              "trade_lines": 3
+            }
+          },
+          {
+            "split": "validation",
+            "start": "2023-08-14",
+            "end": "2023-09-26",
+            "training_sessions": 160,
+            "training_net_pnl": {
+              "5": 5242.922473202294,
+              "20": 3261.727502077253,
+              "60": -2499.673619328996
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 32,
+              "annualized_return": 0.09625592956697293,
+              "annualized_volatility": 0.0054826151593186205,
+              "sharpe_rf_zero": 16.767907581752155,
+              "max_drawdown": -0.00037076158679927307,
+              "gross_pnl": 1205.0786064944323,
+              "net_pnl": 1173.8286064944318,
+              "cost": 31.25,
+              "turnover": 5,
+              "trade_lines": 5
+            }
+          },
+          {
+            "split": "test",
+            "start": "2023-09-27",
+            "end": "2023-12-26",
+            "training_sessions": 192,
+            "training_net_pnl": {
+              "5": 6428.912707685785,
+              "20": 3911.1882248319216,
+              "60": -3760.4929151942297
+            },
+            "lookback": 5,
+            "evaluation": {
+              "sessions": 65,
+              "annualized_return": 0.0752887924516823,
+              "annualized_volatility": 0.005241089166399789,
+              "sharpe_rf_zero": 13.854608908409801,
+              "max_drawdown": -0.00040859010993166134,
+              "gross_pnl": 1958.7305112067352,
+              "net_pnl": 1889.9805112067352,
+              "cost": 68.75,
+              "turnover": 11,
+              "trade_lines": 9
+            }
+          }
+        ]
+      }
+    }
+  }
+}

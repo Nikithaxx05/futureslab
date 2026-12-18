@@ -1,0 +1,12 @@
+{
+  "source": "weather",
+  "sha256": "ec30ce3122a2c4c9eb9b1364783fb8d751c873f332a1359b0aaba66380ef14ba",
+  "run_id": "ec30ce3122a2c4c9eb9b1364783fb8d751c873f332a1359b0aaba66380ef14ba",
+  "version": 1,
+  "retrieved_at": "2026-12-18T20:50:27.630322+00:00",
+  "station": "USW00094728",
+  "feature_rows": 172916,
+  "first_observation_date": "1869-01-01",
+  "last_observation_date": "2026-12-11",
+  "source_url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00094728.csv.gz"
+}

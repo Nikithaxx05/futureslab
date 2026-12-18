@@ -1,0 +1,217 @@
+{
+  "workload": "synthetic quote panels; one warm-up, five measured repetitions",
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "python": "3.11.16",
+  "packages": {
+    "duckdb": "1.5.0",
+    "polars": "1.39.0",
+    "numpy": "2.3.2",
+    "xarray": "2025.10.1"
+  },
+  "workloads": [
+    {
+      "quotes": 1200,
+      "markets": 2,
+      "stages": {
+        "ingest": {
+          "median_ms": 84.125,
+          "min_ms": 81.205,
+          "max_ms": 154.472,
+          "samples_ms": [
+            98.347,
+            154.472,
+            84.125,
+            81.205,
+            82.166
+          ]
+        },
+        "deduplicate": {
+          "median_ms": 15.176,
+          "min_ms": 14.221,
+          "max_ms": 19.409,
+          "samples_ms": [
+            14.221,
+            19.409,
+            14.693,
+            15.673,
+            15.176
+          ]
+        },
+        "session_availability": {
+          "median_ms": 1.067,
+          "min_ms": 0.986,
+          "max_ms": 1.084,
+          "samples_ms": [
+            1.084,
+            1.084,
+            1.067,
+            0.986,
+            1.03
+          ]
+        },
+        "continuous": {
+          "median_ms": 1.136,
+          "min_ms": 1.028,
+          "max_ms": 1.195,
+          "samples_ms": [
+            1.19,
+            1.195,
+            1.136,
+            1.028,
+            1.092
+          ]
+        },
+        "curves": {
+          "median_ms": 2.724,
+          "min_ms": 1.743,
+          "max_ms": 3.394,
+          "samples_ms": [
+            2.781,
+            3.394,
+            2.624,
+            2.724,
+            1.743
+          ]
+        },
+        "backtest": {
+          "median_ms": 3.852,
+          "min_ms": 3.59,
+          "max_ms": 4.46,
+          "samples_ms": [
+            3.59,
+            3.852,
+            4.46,
+            3.648,
+            4.364
+          ]
+        },
+        "as_of_two_vintages": {
+          "median_ms": 12.993,
+          "min_ms": 10.547,
+          "max_ms": 15.806,
+          "samples_ms": [
+            15.806,
+            12.993,
+            13.155,
+            10.547,
+            10.72
+          ]
+        },
+        "duckdb_group_by": {
+          "median_ms": 0.548,
+          "min_ms": 0.491,
+          "max_ms": 0.839,
+          "samples_ms": [
+            0.839,
+            0.623,
+            0.548,
+            0.51,
+            0.491
+          ]
+        }
+      }
+    },
+    {
+      "quotes": 29504,
+      "markets": 8,
+      "stages": {
+        "ingest": {
+          "median_ms": 2022.127,
+          "min_ms": 1703.687,
+          "max_ms": 2715.67,
+          "samples_ms": [
+            1703.687,
+            2105.912,
+            1948.005,
+            2715.67,
+            2022.127
+          ]
+        },
+        "deduplicate": {
+          "median_ms": 319.858,
+          "min_ms": 315.086,
+          "max_ms": 376.956,
+          "samples_ms": [
+            376.956,
+            316.758,
+            319.858,
+            353.419,
+            315.086
+          ]
+        },
+        "session_availability": {
+          "median_ms": 28.158,
+          "min_ms": 24.784,
+          "max_ms": 59.547,
+          "samples_ms": [
+            28.158,
+            58.478,
+            24.784,
+            59.547,
+            25.016
+          ]
+        },
+        "continuous": {
+          "median_ms": 24.13,
+          "min_ms": 23.968,
+          "max_ms": 24.801,
+          "samples_ms": [
+            24.113,
+            24.742,
+            24.801,
+            24.13,
+            23.968
+          ]
+        },
+        "curves": {
+          "median_ms": 40.885,
+          "min_ms": 39.72,
+          "max_ms": 70.428,
+          "samples_ms": [
+            39.72,
+            70.428,
+            40.885,
+            40.956,
+            40.579
+          ]
+        },
+        "backtest": {
+          "median_ms": 82.47,
+          "min_ms": 79.408,
+          "max_ms": 86.972,
+          "samples_ms": [
+            79.408,
+            82.47,
+            86.972,
+            83.083,
+            82.034
+          ]
+        },
+        "as_of_two_vintages": {
+          "median_ms": 8.594,
+          "min_ms": 7.909,
+          "max_ms": 9.54,
+          "samples_ms": [
+            9.122,
+            8.271,
+            8.594,
+            7.909,
+            9.54
+          ]
+        },
+        "duckdb_group_by": {
+          "median_ms": 0.955,
+          "min_ms": 0.847,
+          "max_ms": 1.028,
+          "samples_ms": [
+            1.028,
+            0.955,
+            0.888,
+            0.847,
+            0.98
+          ]
+        }
+      }
+    }
+  ]
+}

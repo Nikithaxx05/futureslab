@@ -1,0 +1,7 @@
+# Research methodology
+
+The demo freezes carry, 20-session momentum and long-only rules before evaluation. It reports a 50/25/25 chronological split. Each date inherits earlier strategy state, with no fitting or hyperparameter selection on any split. Carry uses the sign of front-to-second annualized carry. Momentum sums one-contract dollar mark changes using the prior selected contract for each link. A missing link clears lookback history.
+
+Each strategy runs under calendar and volume rolls and under zero, base and doubled base trading costs. Daily variation margin accrues on the existing position before trades. The model uses integer contracts, assumed settlement fills, zero collateral return, no financing and no margin constraint. Each market has its own starting equity of 100,000. Sharpe uses a zero risk-free rate and 252 sessions per year. No significance inference is drawn from deterministic fixtures.
+
+The separate momentum walk-forward experiment compares 5-, 20- and 60-session lookbacks. For each of two validation folds and the final test fold, it selects the lookback with the highest accumulated net P&L on the expanding history strictly before the fold. Ties favor shorter lookbacks. Each evaluation sleeve starts flat and warms up indicators on earlier sessions. It assumes no compulsory closing trade at the fold endpoint. Final test observations play no part in horizon selection.
